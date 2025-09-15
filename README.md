@@ -1,4 +1,7 @@
-# ak
-## Technology Used
+# Hi there 👋
 
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+## 🚀 Technology Used
+- Bash
+- Python
+- Git
+- JavaScript
